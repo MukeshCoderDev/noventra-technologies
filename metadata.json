@@ -1,0 +1,6 @@
+{
+  "name": "Noventra Technologies",
+  "description": "Global AI Data, Human Intelligence, Evaluation, and Operations Ecosystem — building the intelligence behind tomorrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
